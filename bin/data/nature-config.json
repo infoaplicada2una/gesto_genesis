@@ -1,0 +1,9 @@
+{
+  "osc_port": 9000,
+  "hold_s": 0.8,
+  "min_duration_s": [8, 8, 6, 8],
+  "ask_every_s": 10,
+  "hint_after_s": 10,
+  "catastrophe_cooldown_s": 12,
+  "catastrophe_chance": 1
+}
